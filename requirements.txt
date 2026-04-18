@@ -1,0 +1,8 @@
+# Tested with Python 3.12.
+# Unpinned on purpose — pip will install the latest wheels compatible
+# with your Python version. For an exact lockfile, run `pip freeze > requirements.lock`.
+
+pandas
+scikit-learn
+matplotlib
+numpy

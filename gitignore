@@ -1,0 +1,52 @@
+# --- Virtual environments (never commit) ---
+venv/
+env/
+.venv/
+.env/
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Office lock files (appear when a doc is open) ---
+.~lock.*
+~$*
+
+# --- Large datasets — NEVER commit these ---
+datasets/
+datasets_with_attacks.zip
+datasets_no_attacks.zip
+*.asc
+*_classification.csv
+
+# --- Large result zips (folders with PNG/CSV are fine, zips are redundant) ---
+results.zip
+results_*.zip
+
+# --- Temporary / scratch ---
+*.log
+*.tmp
+scratch/
